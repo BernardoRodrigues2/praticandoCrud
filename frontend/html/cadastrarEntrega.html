@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/principal.css">
+    <script src="../js/cadastrarEntrega.js"defer></script>
+    <title>Sistema de Entregas</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="../html/cadastrarEntrega.html">Cadastrar Entregas</a>
+            <a href="../html/listarEntrega.html">Listar Entregas</a>
+            <a href="../html/consultarEntrega.html">Consultar Entregas</a>
+            <a href="../html/apagarEntrega.html">Apagar Entregas</a>
+        </nav>
+    </header>
+    <main>
+        <article>
+            <h1>
+                Sistema de cadastro de Entrega
+            </h1>
+        </article><br>
+
+        <label for="carga">Digite qual é a sua carga: </label><br>
+        <input type="text" id="carga" placeholder="Digite Aqui: "><br><br>
+
+        <label for="descricao">Digite qual é a descrição da sua entrega: </label><br>
+        <input type="text" id="descricao" placeholder="Digite Aqui: "><br><br>
+
+        <label for="peso">Digite qual é o peso da sua entrega: </label><br>
+        <input type="number" id="peso" placeholder="Digite Aqui: "><br><br>
+
+        <label for="distancia">Digite qual é a distancia da sua entrega: </label><br>
+        <input type="number" id="distancia" placeholder="Digite Aqui: "><br><br>
+
+        <label for="prioridade">Digite qual é a prioridade da sua entrega: </label><br>
+        <input type="text" id="prioridade" placeholder="Digite Aqui: "><br><br>
+
+        <button id="btn_cadastrar">Cadastrar</button><br>
+    </main>
+    <div id="resposta"></div>
+</body>
+</html>
